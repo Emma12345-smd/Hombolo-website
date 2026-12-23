@@ -1,0 +1,538 @@
+
+/* =====================================
+   HOMBOLO HIGH SCHOOL
+   GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7f5;
+    color: #333;
+    line-height: 1.7;
+}
+
+:root {
+    --primary: #075c32;
+    --secondary: #0b7a43;
+    --dark: #063b25;
+    --light: #eaf5ee;
+    --white: #ffffff;
+    --text: #333333;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    background: var(--primary);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.logo h2 {
+    font-size: 25px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.logo span {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #c5e8d2;
+}
+
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 18px;
+}
+
+.navbar ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #b5e8c7;
+}
+
+#logoutBtn {
+    background: #ffffff;
+    color: var(--primary);
+    border: none;
+    padding: 9px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   HOME SECTION
+===================================== */
+
+.home {
+    min-height: 580px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+
+    background:
+        linear-gradient(
+            rgba(0, 45, 25, 0.75),
+            rgba(0, 45, 25, 0.75)
+        ),
+        url("images/school.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.home-content {
+    max-width: 850px;
+    color: white;
+}
+
+.home-content h1 {
+    font-size: 43px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.home-content h1 span {
+    display: block;
+    color: #b8e9c9;
+}
+
+.home-content p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffffff;
+    color: var(--primary);
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b8e9c9;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   GENERAL SECTIONS
+===================================== */
+
+.section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: var(--primary);
+    font-size: 32px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.section h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: var(--secondary);
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+.section > p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 16px;
+}
+
+
+/* =====================================
+   ACADEMIC SECTION
+===================================== */
+
+.academic-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.academic-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.academic-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.academic-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+
+/* =====================================
+   DEPARTMENT SECTION
+===================================== */
+
+.department-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.department-card {
+    background: white;
+    padding: 30px;
+    border-left: 5px solid var(--secondary);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.department-card:hover {
+    transform: translateY(-5px);
+}
+
+.department-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   VISION AND MISSION
+===================================== */
+
+.vision-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.vision-card {
+    background: var(--white);
+    padding: 35px 25px;
+    border-radius: 10px;
+    border-top: 5px solid var(--secondary);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.vision-card h3 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   FORMS
+===================================== */
+
+form {
+    max-width: 550px;
+    margin: 30px auto 0;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    color: var(--dark);
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    background: #ffffff;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 5px rgba(11,122,67,0.2);
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: var(--secondary);
+}
+
+
+/* =====================================
+   STUDENT DASHBOARD
+===================================== */
+
+#studentDashboard {
+    display: none;
+}
+
+#studentInformation {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.footer p {
+    margin: 7px 0;
+    color: #d5e8dc;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 15px 4%;
+    }
+
+    .navbar ul {
+        gap: 10px;
+    }
+
+    .navbar ul li a {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        position: sticky;
+        flex-wrap: wrap;
+    }
+
+    .logo h2 {
+        font-size: 21px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        background: var(--dark);
+        position: absolute;
+        top: 100%;
+        left: 0;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .navbar ul.active {
+        display: flex;
+    }
+
+    .navbar ul li {
+        text-align: center;
+    }
+
+    .navbar ul li a {
+        display: block;
+        padding: 8px;
+        font-size: 15px;
+    }
+
+    .home {
+        min-height: 480px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+    .academic-container,
+    .department-container,
+    .vision-container {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 25px 18px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .logo h2 {
+        font-size: 18px;
+    }
+
+    .logo span {
+        font-size: 11px;
+    }
+
+    .home-content h1 {
+        font-size: 25px;
+    }
+
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.school-logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+/* GALLERY SECTION */
+
+.section-description {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.gallery-item {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.gallery-item h3 {
+    padding: 15px;
+    color: #006633;
+}
